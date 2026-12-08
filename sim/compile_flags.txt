@@ -1,0 +1,7 @@
+-xc
+-std=c11
+-Wall
+-Wextra
+-I../components/panel_ui/include
+-I../components/weather/include
+-I../components/cjson

@@ -1,0 +1,31 @@
+# Private settings: WiFi password and home location. Never commit.
+main/config.h
+
+# Build output (the firmware has config.h values compiled in)
+build/
+sim_out/
+
+# Generated from sdkconfig.defaults on first build
+sdkconfig
+sdkconfig.old
+
+# Editor / desktop files tied to this machine
+.vscode/
+.cache/
+.directory
+
+# Claude / AI assistant files
+.claude/
+.claude.json
+CLAUDE.md
+CLAUDE.local.md
+.mcp.json
+
+# Personal notes and leftovers the firmware doesn't need
+docs/GHOST_ART.md
+assets/art/ghost.png
+
+# Other secrets and junk that should never be shared
+.env
+.env.*
+__pycache__/
